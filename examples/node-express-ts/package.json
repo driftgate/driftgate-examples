@@ -1,0 +1,16 @@
+{
+  "name": "driftgate-example-node-express-ts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "check": "node --check src/server.ts"
+  },
+  "dependencies": {
+    "@driftgate/sdk": "^0.1.0",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.5"
+  }
+}
